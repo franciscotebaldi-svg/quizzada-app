@@ -1,7 +1,6 @@
 # Quizzada
 
-
-A new Flutter project.
+impressões experimento : o hot reload atualizou a tela sem perder o estado, já o hot restart zerou o contador
 
 ## Getting Started
 
